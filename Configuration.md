@@ -34,7 +34,7 @@ Please note if any of the modules in the current stable version of the programme
 
 ## How to execute the program
 
-`Disclaimer`: We assume you have followed the installation document
+`Disclaimer`: MUST have followed the installation document
 
 ### Run the program 
 
@@ -46,7 +46,7 @@ Please note if any of the modules in the current stable version of the programme
 
 ## How to execute tests
 
-`Disclaimer`: We assume you have followed the installation document
+`Disclaimer`: MUST have followed the installation document
 
 <a name="section3" />
 
