@@ -25,30 +25,47 @@ You will need to have the following installed on your machine
 * [Java](https://www.java.com/en/download/)
 * [Maven](https://maven.apache.org/)
 
+***
 ### WARNING
 
 Please note if any of the modules in the current stable version of the program have become deprecated, the application may fail to execute. If this occurs please feel free to email me, so that I can update the program accordingly. If you wish to remedy this yourself, you will have to install a version of the module that isn't yet deprecated and adjust the current source code to meet the implementations of the non-deprecated module.
 
+***
 <a name="section3" />
 
 ## How to execute the program
 
-_**Disclaimer:**_ **MUST** have followed the installation instructions for the commands to work.
+_**Disclaimer:**_ **MUST** have the installed the prerequisites specified in the installation instructions for the commands below to work.
 
-### Run the program 
+1.	Open the terminal
+2.	Navigate to the program directory
+3.	Run the commands below to either execute the program or create a JAR
 
-`mvn exec:java -Dexec.mainClass="app.presenter.MainStagePresenter"`
+### Command to run the program
+**Option 1:**
+-	Executable JAR is pre-configured with the program directory. Double-clicking the JAR is sufficient to run the program. May need to adjust security to allow installation of the program on specific operating systems. Steps in how to do this should be provided by the operating system. 
 
-### Create the JAR 
+**Option 2:**
+-	`mvn exec:java -Dexec.mainClass="app.presenter.MainStagePresenter"`
+
+
+### Command to create an executable JAR
 
 `mvn clean compile assembly:single`
+
+_**Note:**_ This command takes control of your mouse for about 5 seconds to run the automated interface tests before creating the executable JAR, please wait until these are finished. The executable JAR will be created in the target directory which is within the program directory.
+
 
 <a name="section4" />
 
 ## How to execute tests
 
-_**Disclaimer:**_ **MUST** have followed the installation instructions for the command to work.
+_**Disclaimer:**_ **MUST** have the installed the prerequisites specified in the installation instructions for the command below to work.
 
-### Run the test for the program 
+1.	Open the terminal
+2.	Navigate to the program directory
+3.	Run the below command to execute the tests for the program
+
+### Command to run the tests
  
 `mvn test`
